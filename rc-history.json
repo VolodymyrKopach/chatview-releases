@@ -527,6 +527,36 @@
       "zlib"
     ],
     "published_at": "2026-12-02T01:19:34.136Z",
-    "notes_approved": false
+    "notes_approved": true,
+    "notes": {
+      "uk": [
+        "Claude на Windows тепер стартує надійно: довгий запит більше не ламає запуск, а коли щось іде не так, Logopsis називає справжню причину.",
+        "Шлях до Claude Code тепер можна змінити в налаштуваннях, і він застосовується одразу, без перезапуску.",
+        "Оновлення Claude Code стало безпечнішим: пошкоджена копія більше не замінює робочу.",
+        "Під час вибору моделі тепер доступні оркестратори й моделі з Antigravity.",
+        "Голос Лого тепер лунає раніше: звук починається, поки відповідь ще готується."
+      ],
+      "en": [
+        "Claude on Windows now starts reliably: a long request no longer breaks the launch, and when something goes wrong, Logopsis names the real reason.",
+        "The path to Claude Code can now be changed in Settings, and it applies right away without a restart.",
+        "Updating Claude Code is now safer: a broken copy no longer replaces the working one.",
+        "Model selection now includes orchestrators and models from Antigravity.",
+        "Logo's voice now starts sooner: the sound begins while the answer is still being prepared."
+      ],
+      "ru": [
+        "Claude на Windows теперь стартует надёжно: длинный запрос больше не ломает запуск, а если что-то идёт не так, Logopsis называет настоящую причину.",
+        "Путь к Claude Code теперь можно изменить в настройках, и он применяется сразу, без перезапуска.",
+        "Обновление Claude Code стало безопаснее: повреждённая копия больше не заменяет рабочую.",
+        "При выборе модели теперь доступны оркестраторы и модели из Antigravity.",
+        "Голос Лого теперь слышен раньше: звук появляется, пока ответ ещё готовится."
+      ],
+      "es": [
+        "Claude en Windows ahora inicia sin problemas: una consulta larga ya no rompe el arranque y, cuando algo falla, Logopsis indica la causa real.",
+        "La ruta de Claude Code ahora se puede cambiar en Configuración y se aplica de inmediato sin reiniciar.",
+        "Actualizar Claude Code ahora es más seguro: una copia dañada ya no reemplaza a la que funciona.",
+        "La selección de modelo ahora incluye orquestadores y modelos de Antigravity.",
+        "La voz de Logo ahora se escucha antes: el sonido empieza mientras la respuesta aún se está preparando."
+      ]
+    }
   }
 ]
