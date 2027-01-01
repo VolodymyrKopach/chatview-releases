@@ -1,8 +1,8 @@
 {
-  "version": "0.3.30",
-  "url": "https://github.com/VolodymyrKopach/chatview-releases/releases/download/friends-0.3.30/payload.zip",
-  "sha256": "04676afed604b4fcaa0d69d29fa2e0b5d52b72ce09077f154b7c7e3a61f36373",
-  "sig": "cXNQAlGqXCfH+XbIEc5UzW1NtY1gUd6EQJCf25FPVLMbOxSn0RAC5lNwYQdixswl8PODAESbc77gXmez5OinDA==",
+  "version": "0.3.31",
+  "url": "https://github.com/VolodymyrKopach/chatview-releases/releases/download/friends-0.3.31/payload.zip",
+  "sha256": "bc5022ad14616b24ab97a4589464022e15200f480ce25174ffee34f04a90e210",
+  "sig": "oPW5h92D0YehhAce1LZ/uiPajypJnlcOCpnrcLHrYW/XL/qiU0xXWo6UfUp60fYcaCXCXlslq9IMsiz8ag/IAQ==",
   "sig_alg": "ed25519-v1",
   "critical": false,
   "installer_url": "",
@@ -82,5 +82,5 @@
     "zipfile",
     "zlib"
   ],
-  "meta_sig": "zNV/OKdZ0Q1xa5u0v6LO0fkQPRFQjMkmQtxbxA0djbTvJTUFMfmpcuBBqYceLci4ar/ooS+4xNxIbn+LUb/FDA=="
+  "meta_sig": "dpzLR/gTT9C/eYuhbBCiTq+ofNNQucZ81TG62CczLPiPiGtiBxX7JRr+WeFB6+J64XxIzloDT11HabDzsd75AA=="
 }
